@@ -1,0 +1,10 @@
+{
+  "name": "VoxelCraft 3D Sandbox",
+  "short_name": "VoxelCraft",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "3D voxel sandbox game with Survival, Creative, Hardcore, Nether, End, Ender Dragon, Warden, and Multiplayer."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "voxelcraft-multiplayer-server",
+  "version": "1.0.0",
+  "description": "Free 24/7 multiplayer server for VoxelCraft (supports unlimited players across Android & PC)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
